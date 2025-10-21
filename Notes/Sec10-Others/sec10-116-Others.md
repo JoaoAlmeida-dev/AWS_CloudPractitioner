@@ -1,7 +1,8 @@
 Next lecture [here](./sec10-120-Summary.md)
 
+# Section 10 Others
 
-# API Gateway
+## API Gateway
 
 Fully managed service to easily create, publish, maintain, monitor and secure APIs
 
@@ -14,7 +15,7 @@ Fully managed service to easily create, publish, maintain, monitor and secure AP
   * API keys
   * Monitoring
 
-# Batch
+## Batch
 
 Fully managed batch processing at any scale
 
@@ -28,7 +29,7 @@ A batch job is a job with a start and end (opposed to continuous)
 * Helpful for cost optimizations and focusing less on infrastructure
 
 
-## Batch vs Lambda
+### Batch vs Lambda
 
 | Batch      | Lambda      |
 | ------------- | ------------- |
@@ -38,7 +39,7 @@ A batch job is a job with a start and end (opposed to continuous)
 | Relies on EC2 (can be managed by AWS)| Serverless|
 
 
-# Lightsail
+## Lightsail
 
 * Virtual servers, storage, databases and networking
 * Low and predictable pricing

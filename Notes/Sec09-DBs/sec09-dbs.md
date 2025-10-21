@@ -1,8 +1,11 @@
 Next lecture [here](./sec09-dbsummary.md)
 
-# Aurora vs RDS
 
-## RDS - Relational Database service
+# Section 9 DBs
+
+## Aurora vs RDS
+
+### RDS - Relational Database service
 
 Managed DB service for DB which use SQL language
 
@@ -17,7 +20,7 @@ Supports: Postgres, MySQL, MariaDB, Oracle, Microsoft SQL, IBM DB2, Aurora (aws 
 * Scaling capabilities
 * Storage backed by EBS
 
-## Aurora
+### Aurora
 Proprietary database service offered by aws
 
 Automatically grows in sizes of 10GB, up to 128TB
@@ -25,7 +28,7 @@ Automatically grows in sizes of 10GB, up to 128TB
 Costs 20% more than RDS but is more efficient
 
 
-### Amazon aurora serverless 
+#### Amazon aurora serverless 
 
 * Automated database instantiation and auto-scaling based on usage
 * PostgreSQL and MySQL are both supported
@@ -34,9 +37,9 @@ Costs 20% more than RDS but is more efficient
 * Pay per second, can be more cost-effective
 Good for infrequent, intermittent or upredictable workloads
 
-## RDS Deployment
+### RDS Deployment
 
-### Read Replicas
+#### Read Replicas
 
 Replicates the main DB to distribute workload caused from db reads.
 
@@ -44,13 +47,13 @@ Replicates the main DB to distribute workload caused from db reads.
 * Can create uo to `15` replicas
 * Data is only written to main DB 
 
-### Multi-AZ
+#### Multi-AZ
 
 * Failover in case of AZ outage
 * Data is only written to the main database
 * Can only have 1 other AZ as failover
 
-### Multi-region
+#### Multi-region
 
 Multiple replicas in multiple regions
 
@@ -60,7 +63,7 @@ Apps read from local region replica but only write to original replica/instance.
 * Local performance
 * Disaster recovery
 
-# Elasticache
+## Elasticache
 
 Managed Redis or Memcached
 
@@ -71,7 +74,7 @@ Caches are in-memory databases with high performance, low latency.
 
 AWS takes care of OS maintenence/patching, optimizations, setup, configuration, monitoring, failure recovery and backups.
 
-# DynamoDB
+## DynamoDB
 
 * Fully managed across 3 AZ 
 * No-SQL database
@@ -85,7 +88,7 @@ AWS takes care of OS maintenence/patching, optimizations, setup, configuration, 
 
 No sql db -> Key/value database 
 
-## DAX - DynamoDb accelerator
+### DAX - DynamoDb accelerator
 
 Like Elasticache but specific for DynamoDB
 
@@ -94,7 +97,7 @@ Like Elasticache but specific for DynamoDB
 * Secure, highly scalable, highly available
 * Only for DynamoDB
 
-## Global tables
+### Global tables
 
 Makes dynamoDb accessible to all regions with `low latency`
 
@@ -105,7 +108,7 @@ Example, main db is on us-east-1 and we have replica in eu-west-3, users in us w
 `Active-Active` replication (read/write to any AWS region)
 
 
-# Redshift
+## Redshift
 
 Based on PostgreSQL but not used for OLTP - Online transaction processing
 
@@ -120,7 +123,7 @@ Instead it is OLAP - Online analytical processing (Analytics and Data warehousin
 * Has SQL interface
 * Integrated with BI tools (AWS Quicksight, Tableau, etc)
 
-## Redshift serverless
+### Redshift serverless
 
 Automatically provisions and scales data warehouse capacity
 
@@ -130,7 +133,7 @@ Pay what you use
 
 Use cases: Reporting, Dashboards, Real time analytics.
 
-# EMR 
+## EMR 
 
 Elastic Map Reduce - helps creating Hadoop Clusters (Big data)
 
@@ -141,7 +144,7 @@ Elastic Map Reduce - helps creating Hadoop Clusters (Big data)
 * Auto-scaling and integrated with Spot-Instances
 * Use cases: data processing, machine learning, web indexing, big data, ...
 
-# Athena
+## Athena
 
 * Serverless query to perform analytics on S3 files.
 * Uses standart SQL 
@@ -149,7 +152,7 @@ Elastic Map Reduce - helps creating Hadoop Clusters (Big data)
 * 5$ per TB of data scanned
 * Use compressed or columnar data (cost-saving  - less scans)
 
-# Quicksight
+## Quicksight
 
 Serverless ML-powered business intelligence service to create interactive dashboards
 
@@ -157,7 +160,7 @@ Fast, auto scallable, embeddable, with per-session pricing
 
 Integrated with RDS, Aurora, Athena, Redshift, S3
 
-# DocumentDB
+## DocumentDB
 
 Aurora is AWS implementation for PostgreSQL, MySQL, ...
 
@@ -169,7 +172,7 @@ DocumentDB is the AWS implementation for `MongoDB` (no-sql)
 * Storage auto grows in increments of 10GB
 * Automatically scales to workloads with millions requests/sec
 
-# Neptune
+## Neptune
 
 Fully managed Graph DB
 
@@ -185,7 +188,7 @@ Can store billions of relations and query qith milliseconds latency
 
 Great for knowledge graphs (Wikipedia), fraud detection, recommendation systems, social networking.
 
-# Timestream
+## Timestream
 
 Fully managed serverless `time series` database.
 
@@ -194,7 +197,7 @@ Fully managed serverless `time series` database.
 * 1000s faster & 1/10th cost of relational DBs
 * Built in time series analytics functions (helps pattern identification, near real time)
 
-# QLDB - Quantum Ledger DB
+## QLDB - Quantum Ledger DB
 
 A  `Central authority` ledger database .
 
@@ -209,7 +212,7 @@ On each modification a hash is created from the sequence.
 * Modify data using SQL.
 
 
-# Amazon Managed blockchain
+## Amazon Managed blockchain
 
 Build apps where multiple parties execute transactions without the need for a trusted, central authority.
 
@@ -222,7 +225,7 @@ Compatible with:
 
 `Decentralized authority`
 
-# AWS Glue
+## AWS Glue
 
 * Managed `extract, transform, and load` (ETL) service.
 * Useful to prepare and transform data for analytics
@@ -231,7 +234,7 @@ Compatible with:
 Extracts the data from S3, glue uses a script to transform data and then data can be loaded for example into a Redshift db  for analysing.
 
 
-## Glue data catalog
+### Glue data catalog
 
 Catalog of dataset within AWS
 
@@ -239,7 +242,7 @@ Has reference of everything: column names, field names, types,
 
 Can be used by services such as Athena, Redshift, EMR to discover datasets and discover schemas for them.
 
-# DMS - Database Migration Service
+## DMS - Database Migration Service
 
 Migrates data from one DB to another.
 

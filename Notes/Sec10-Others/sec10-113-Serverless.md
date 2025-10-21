@@ -1,6 +1,7 @@
 Next lecture [here](./sec10-116-Others.md)
+# Section 10 Others
 
-# What is serverless
+## What is serverless
 
 No need to manage servers
 
@@ -12,12 +13,12 @@ Initially Serverless == Faas (Function as a service)
 
 Pioneered by AWS Lambda but now also includes anything that is managed: "databases, messaging, storage, etc".
 
-### Examples:
+#### Examples:
 * S3 
 * DynamoDB
 * Fargate
 
-# AWS Lambda
+## AWS Lambda
 
 Virtual functions - no server to manage!
 
@@ -25,7 +26,7 @@ Virtual functions - no server to manage!
 * Run on-demand
 * Auto-scaling
 
-## Benefits
+### Benefits
 
 * Pay per request + per compute time
 * Integrated with entire AWS suite of services
@@ -33,7 +34,7 @@ Virtual functions - no server to manage!
 * Easy monitoring through AWS Cloudwatch
 * Easy to get more resources per funciton (Up to 10GB of RAM)
 
-### Payment
+#### Payment
 More info here: https://aws.amazon.com/lambda/pricing
 
 * Pay per calls :
@@ -47,7 +48,7 @@ More info here: https://aws.amazon.com/lambda/pricing
 
 AWS Lambda is one of the cheapest ways to run serverless so it is very popular
 
-### Language support:
+#### Language support:
 * Node.js
 * Python
 * Java

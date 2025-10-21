@@ -1,6 +1,8 @@
 Next lecture [here](./sec271-Others.md)
 
 
+# Section 21 Architecting
+
 # AWS Well Architected Tool
 
 Free tool to review architecture against the 6 pillars

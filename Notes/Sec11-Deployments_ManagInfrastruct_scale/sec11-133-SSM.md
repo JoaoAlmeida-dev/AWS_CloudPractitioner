@@ -1,6 +1,7 @@
 Next lecture [here](./sec11-136-Summary.md)
+# Section 11 Deployments
 
-# SSM
+## SSM
 
 Helps manage EC2 and On-prem systems at scale
 
@@ -16,7 +17,7 @@ Most important features:
 Works for Linux, Windows, MacOS, Rapsberry Pi OS (Raspbian)
 
 
-## How it works
+### How it works
 
 1. Install SSM agent onto system
    * Installed by default on Amazon Linux AMi and Some Ubuntu AMIs
@@ -25,7 +26,7 @@ Works for Linux, Windows, MacOS, Rapsberry Pi OS (Raspbian)
 
 
 
-## Session Manager
+### Session Manager
 
 Allows to start secure shell on EC2 and on-prem servers
 
@@ -36,7 +37,7 @@ Allows to start secure shell on EC2 and on-prem servers
 * Send session log data to S3 or CloudWatch Logs
 
 
-### Parameter store
+#### Parameter store
 
 * Secure storage for configuration and secrets
 * API keys, passwords, configurations

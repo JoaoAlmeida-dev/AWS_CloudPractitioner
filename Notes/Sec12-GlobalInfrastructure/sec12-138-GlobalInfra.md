@@ -1,6 +1,8 @@
 Next section [Sec13-CloudIntegrations](../Sec13-CloudIntegrations/sec13-149-CloudIntegrations.md)
 
-# Route53
+# Section 12 Global Infrastructure
+
+## Route53
 
 Managed DNS (Domain Name System)
 
@@ -8,7 +10,7 @@ Route users to the closest deployment with least latency
 
 Great for disaster recovery strategies.
 
-# Cloudfront
+## Cloudfront
 
 Caches content on edge locations
 
@@ -16,7 +18,7 @@ Improves read performance -> improves user experience.
 
 DDOS protection
 
-## Origins
+### Origins
 
 * S3 bucket
   * Distributing files and caching them at the edge
@@ -29,7 +31,7 @@ DDOS protection
   * S3 website
   * Any HTTP backen you want
 
-## CloudFront vs S3 Cross Region replication
+### CloudFront vs S3 Cross Region replication
 
 |Cloudfront| S3 cross region replication|
 |---|---|
@@ -40,11 +42,11 @@ DDOS protection
 
 
 
-# S3 Transfer acceleration
+## S3 Transfer acceleration
 
 Increase transfer speed by transferring the file to an AWS edge location which will then forward the data to the S3 bucket in the target region.
 
-# AWS global accelerator
+## AWS global accelerator
 
 Improve global app availability and performance using the AWS global network
 
@@ -53,7 +55,7 @@ Use the AWS internal network to optimize the route to your app (60% improvement)
 2 anycast IP are created for the application and `traffic is sent through Edge location`
 
 
-# Global Accelerator vs Cloudfront
+## Global Accelerator vs Cloudfront
 
 * Both use AWS Global network and edge locations around the world
 * Both integrate with AWS Shield for DDoS protection
@@ -67,7 +69,7 @@ Use the AWS internal network to optimize the route to your app (60% improvement)
 
 Test website - https://speedtest.globalaccelerator.aws/#/
 
-# AWS Outposts
+## AWS Outposts
 
 `Hybrid cloud` businesses that keep an on-premises infrastructure alongside a cloud ijnfrastructure
 
@@ -83,7 +85,7 @@ AWS will setup and manage "Outpost racks" within your on-premises infrastructure
 
 `You are responsible for the physical security of the Outpost Rack`
 
-## Benefits
+### Benefits
 
 * Low-latency access to on-premises systems
 * Locl data processing
@@ -91,7 +93,7 @@ AWS will setup and manage "Outpost racks" within your on-premises infrastructure
 * Easier migration from on-premises to the cloud
 * Fully managed service
 
-# AWS wavelength
+## AWS wavelength
 
 Wavelength Zones are infrastructure deployments embedded within the telecomunication providers's datacenters at the edge of the 5g networks
 
@@ -99,7 +101,7 @@ Brings AWS services to the edge of the 5G networks
 
 No additional charges or service agreements
 
-# AWS Local Zones
+## AWS Local Zones
 
 Places AWs compute, storage, database and other aws services closer to end users.
 

@@ -1,7 +1,9 @@
 Next lecture [here](./sec16-185-encryption.md)
 
-# AWS network firewall
 
+# Section 16 Security
+
+## AWS network firewall
 
 * Protect entire VPC
 * Protection from Layer 3 to Layer 7 
@@ -11,7 +13,7 @@ Next lecture [here](./sec16-185-encryption.md)
   * Inbound from Internet
   * To / from Direct connect & site-to-site VPN
 
-## AWS firewall manager
+### AWS firewall manager
 
 Manage security rules in all accounts of aws 
 
@@ -24,7 +26,7 @@ Security policy:
 Rules are applied to new resources as they are created (good for compliance) accross all and future accounts in organization
 
 
-# Pen testing on AWS Cloud
+## Pen testing on AWS Cloud
 
 AWS customers are welcome to security assessment or penetration tests against their AWS Infrastructure without prior approval for 8 services:
 

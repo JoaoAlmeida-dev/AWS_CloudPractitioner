@@ -1,6 +1,8 @@
 Next lecture [here](./sec10-113-Serverless.md)
 
-# ECS - Elastic Container Service
+# Section 10 Others
+
+## ECS - Elastic Container Service
 
 Launch docker containers on AWS
 
@@ -9,14 +11,14 @@ Launch docker containers on AWS
 * Has integrations with `App Load Balancer`
 
 
-# ¨¨
+## ¨Docker¨
 
 Launch docker containers on AWS
 * `No need to provision and maintain` infrastructure (EC2 instances)
 * Serverless
 * AWS just runs containers based on CPU / RAM specified
 
-# ECR - Elastic container Registry
+## ECR - Elastic container Registry
 
 Private Docker Registry on AWS
 

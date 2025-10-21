@@ -1,5 +1,8 @@
 Next lecture [here](./responsibility_model.md)
 
+
+# Section 5 EC2
+
 ### On-demand 
 linux or windows - pay by second
 other OS - pay by hour

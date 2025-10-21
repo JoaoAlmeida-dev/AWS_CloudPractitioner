@@ -1,8 +1,11 @@
 Next lecture [here](./sec16-199-summary.md)
 
-# Encryption
 
-## Data at rest vs Data in transit
+# Section 16 Security
+
+## Encryption
+
+### Data at rest vs Data in transit
 
 * **At rest**: data stored or archived on a device:
   * On a hard disk, on a RDS instance, in S3 Glacier Deep Archive, etc.
@@ -13,7 +16,7 @@ Next lecture [here](./sec16-199-summary.md)
 Ideally we should encrypt data in both states 
 For this we use **encryption keys**.
 
-## AWS KMS (Key Management Service)
+### AWS KMS (Key Management Service)
 
 AWS manages the encryption keys for us
 
@@ -29,7 +32,7 @@ AWS manages the encryption keys for us
   * Storage Gateway
 
 
-## CloudHSM
+### CloudHSM
 
 AWS provisions encryption **hardware**
 
@@ -39,7 +42,7 @@ Dedicated Hardware (HSM = Hardware Security Module)
 
 HSM device is tamper resistant, FIPS 140-2 Level 3 compliance.
 
-## Types of KMS Keys
+### Types of KMS Keys
 
 * Customer managed keys
   * Create and managed by customer
@@ -55,7 +58,7 @@ HSM device is tamper resistant, FIPS 140-2 Level 3 compliance.
   * Keys generated from your own CloudHSM hardware device
   * Cryptographic operations are performed within the CloudHSM cluster
 
-## ACM AWS Certificate Manager
+### ACM AWS Certificate Manager
 
 * Easy provision, manage and deploy SSL/TLS Certificates
 * Used to provide in flight ecryption for wedbsites (HTTPS)
@@ -67,7 +70,7 @@ HSM device is tamper resistant, FIPS 140-2 Level 3 compliance.
   * Cloudfront Distributions
   * APIs on API Gateway
 
-## AWS Secrets manager
+### AWS Secrets manager
 
 Newer service - storing secrets
 
@@ -79,7 +82,7 @@ Newer service - storing secrets
 
 Mostly meant for RDS integration 
 
-## AWS Artifact (not really a service)
+### AWS Artifact (not really a service)
 
 Portal that gives customers on-demand access to AWS compliance documentation and AWS agreements
 
@@ -89,7 +92,7 @@ Portal that gives customers on-demand access to AWS compliance documentation and
 
 Can be used to support internal audit or compliance 
 
-## Amazon GuardDuty
+### Amazon GuardDuty
 
 * Intelligent threat discovery to protect aws account
 * Uses machine learning algorithms, anomaly detection, 3rd party data
@@ -102,7 +105,7 @@ Can be used to support internal audit or compliance
 * EventBridge rules for notifications
 * Can protect agains CryptoCurrency attacks
 
-## AWS Inspector
+### AWS Inspector
 
 * Automated security assessments
 * EC2 instances:
@@ -115,7 +118,7 @@ Can be used to support internal audit or compliance
 * Reporting and integration with AWS Security hub
 * Send findings to AWS event Bridge
 
-#### What does Inspector evaluate
+##### What does Inspector evaluate
 
 **Remember**: Only for EC2 instances, Container images, and lambda functions
 
@@ -124,7 +127,7 @@ Can be used to support internal audit or compliance
 * Network reachability
 * Risk score is associated with all vulnerabilities for prioritization
 
-## AWS Config
+### AWS Config
 
 * Helps with auditing and recording compliance of AWS resources.
 * Helps record configurations and changes over time.
@@ -137,13 +140,13 @@ Can be used to support internal audit or compliance
 * AWS Config is a per-region service.
 * Can be aggregated accross regions and accounts.
 
-## AWS Macie
+### AWS Macie
 
 Fully managed data security and data privacy service that uses machine learning and pattern matching to discover and protect sensitive data in AWS
 
 Helps identify and alert to sensitive data, such as personally identifiable information (PII)
 
-## AWS Security hub
+### AWS Security hub
 
 Central security tool to manage security across multiple aws accounts
 
@@ -151,7 +154,7 @@ Dashboard showing current security and compliance status
 
 Automatically aggregates alerts in predefined or personal findings formats from various aws services and aws partner tools
 
-## Amazon Detective
+### Amazon Detective
 
 Analyzes, investigares and quickly identify **root cause of security issues** or suspicious activities (using ML and graphs)
 
@@ -159,7 +162,7 @@ Automatically collects and processes events from VPC FLow Logs, Cloudtrail, Guar
 
 Produces visualizations with details and context to get to the root cause.
 
-## AWS Abuse
+### AWS Abuse
 
 User can report AWS resources that may be used for abusice or ilegal purposes..
 
@@ -171,7 +174,7 @@ Abusive & prohibited behaviours are:
 * Hosting objectionable or copyrighted content - distributing ilefal or copyrighted content without content
 * Distributed malware - AWS resources distributing softwares to harm computers or machines.
 
-## Root user privileges
+### Root user privileges
 
 Root user = account owner
 
@@ -189,7 +192,7 @@ Root user = account owner
   * Edit or delete an amazon S3 bucket policy that includes an invalid VPC ID or VPC endpoint ID
   * Sign up for GovCloud
 
-## IAM Access Analyzer
+### IAM Access Analyzer
 
 Finds which resources are shared externally
 * S3 buckets

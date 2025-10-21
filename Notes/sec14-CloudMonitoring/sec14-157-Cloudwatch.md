@@ -1,13 +1,15 @@
 Next Section [sec15-VPC](../sec15-VPC/sec15-157-vpc.md)
 
-# Cloudwatch
+# Section 14 Cloud Monitoring
+
+## Cloudwatch
 
 Provides metrics for every service in aws, such as CPU utilization, NetworkIn, ...
 
 * Metrics have timestamps
 * Can create CloudWatch dashboards of metrics
 
-### Important Metrics
+#### Important Metrics
 
 * EC2 instances: CPU utilization, Status checks, Netowrk (RAM not vailable)
   * Metrics every 5 minutes by default
@@ -18,7 +20,7 @@ Provides metrics for every service in aws, such as CPU utilization, NetworkIn, .
 * Service Limits: how much you've been using a service api
 * Custom metrics
 
-## CloudWatch Alarms
+### CloudWatch Alarms
 
 * Used to trigger notifications for any metric
 * Alarm actions
@@ -28,7 +30,7 @@ Provides metrics for every service in aws, such as CPU utilization, NetworkIn, .
 * Can choose the period on which to evaluate alarm
 * Alarm states: OK, INSUFFICIENT_DATA, ALARM
 
-## Cloudwatch Logs
+### Cloudwatch Logs
 
 Collects log files
 
@@ -44,7 +46,7 @@ Enables real-time monitoring of logs
 
 Adjustable log retention
 
-### How to set up:
+#### How to set up:
 
 By default no logs from EC2 instance will go to Cloudwatch
 
@@ -52,18 +54,18 @@ By default no logs from EC2 instance will go to Cloudwatch
 * Make sure IAM permissions are correct
 * Cloudwatch Log agent can be set up on on-prem servers too.
 
-## EventBridge - former Cloudwatch Events
+### EventBridge - former Cloudwatch Events
 
-#### Schedule Cron jobs (shceudled scripts)
+##### Schedule Cron jobs (shceudled scripts)
 
 EX: every hour -> trigger script on lambda function
 
-#### Event pattern
+##### Event pattern
 Event rules to react to a service doing something
 
 IAM root user sign in event -> SNS topic with email notification
 
-# CloudTrail
+## CloudTrail
 
 * Provides governance, compliance and audit for your aws Account
 * Enabled by default
@@ -73,7 +75,7 @@ IAM root user sign in event -> SNS topic with email notification
 * If resource is deleted in AWS, investigate in CloudTrail first
 
 
-# AWS X-ray
+## AWS X-ray
 
 Visual analysis of apps
 
@@ -87,7 +89,7 @@ Advantages:
 * Where am I being throthled? is the bottleneck 
 * Identify users that are impacted
 
-# CodeGuru
+## CodeGuru
 
 ML powered service - Automated code reviews and app performance recommendations.
 
@@ -97,13 +99,13 @@ ML powered service - Automated code reviews and app performance recommendations.
 * CodeGuru Profiler
   * visibility/ recommendations about app performance during runtime (production)
 
-# AWS Health Dashboard
+## AWS Health Dashboard
 
 Shows all regions, all services health
 
 Historical information on each day
 
-### AWS Health Dashboard - Your account
+#### AWS Health Dashboard - Your account
 
 Provides alerts and **remediation guidance** when aws experiences events that impact your account
 

@@ -1,6 +1,7 @@
 Next section [Sec17-MachineLearning](../Sec17-MachineLearning/sec17-200-machineLearning.md)
+# Section 16 Security
 
-# Summary
+## Summary
 
 * **Shield** - Automatic DDoS protection + 24/7 support for advanced issues
 * **WAF** - Firewall to filter incoming requests based on rules

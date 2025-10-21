@@ -1,13 +1,14 @@
 Next lecture [here](./sec11-126-CodeTools.md)
 
+# Section 11 Deployments
 
-# CloudFormation
+## CloudFormation
 
 Declarative way of outlining AWS infrastructure, for any resources (Most are supported)
 
 We can have a file that outlines infrastructure as code and then CloudFormation creates the infrastructure automatically, in the right order, with the exact config specified.
 
-## Benefits
+### Benefits
 
 * Infrastructure as code
   * No resources are manually created, excellent for control
@@ -26,14 +27,14 @@ We can have a file that outlines infrastructure as code and then CloudFormation 
 * Supports almost all AWS resources
   * Can use "custom resources" for resources that are not supported
 
-## CloudFormation + App composer
+### CloudFormation + App composer
 
 * Generates Diagrams:
   * Can see all resources
   * All relations between the components
 
 
-# CDK - Cloud Dev kit
+## CDK - Cloud Dev kit
 
 * Define cloud infrastructure using other programming languages:
   * JS / TS, Python, Java, .NET
@@ -42,7 +43,7 @@ We can have a file that outlines infrastructure as code and then CloudFormation 
   * Great for Lambda functions
   * Great for Docker containers in ECS/EKS
 
-# Beanstalk
+## Beanstalk
 
 Dev centric view of deploying an app on aws
 
@@ -54,7 +55,7 @@ Beanstalk = Platform as a service (Paas)
 
 Free but pay for underlying resources
 
-## Elastic Beanstalk
+### Elastic Beanstalk
 
 * Managed service
   * Instance config / OS is handled by Beanstalk
@@ -72,7 +73,7 @@ Free but pay for underlying resources
 Support for many languages:
 * GO, Java SE/Tomcat, .NET, NodeJS, PHP, Python, Ruby, Packer builder, Single container Docker, Multi container Docker, Preconfigured Docker.
 
-## Health monitoring
+### Health monitoring
 
 * Health agent pushes metrics to CloudWatch
 * Checks for app health, publishes health events

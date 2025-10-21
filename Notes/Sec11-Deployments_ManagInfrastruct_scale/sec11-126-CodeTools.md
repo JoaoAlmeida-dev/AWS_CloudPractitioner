@@ -1,7 +1,8 @@
 Next lecture [here](./sec11-133-SSM.md)
 
+# Section 11 Deployments
 
-# CodeDeploy
+## CodeDeploy
 
 Deploy app automatically
 
@@ -13,7 +14,7 @@ No need for Beanstalk or CloudFormation
 
 Can deploy new app version on ec2 or on-prem servers.
 
-# CodeCommit
+## CodeCommit
 
 Competes with GitHub / GitBucket / Gitlab/ etc...
 
@@ -26,7 +27,7 @@ Benefits:
 * Scalable & highly available
 * Private, Secured, Integrated with AWS
 
-# CodeBuild
+## CodeBuild
 
 Builds code on the cloud
 
@@ -42,7 +43,7 @@ Benefits:
 * Secure
 * Pay as you go pricing - only pay for build time 
 
-# CodePipeline
+## CodePipeline
 
 Orchestrate different steps of a gitops pipeline
 
@@ -54,7 +55,7 @@ Benefits
 * Compatible with COdeCommit, CodeBuild, CodeDeploy, Elastic Beanstalk, CloudFormation, 3rd party services (GitHub) & custom plugins...
 * Fast delivery & rapid updates 
 
-# CodeArtifact
+## CodeArtifact
 
 Software packages depend on each other to be built (code dependencies)
 
@@ -66,7 +67,7 @@ Works with common dependency management tools such as Maven, Gradle, npm, twine,
 
 Developers and CodeBuild can then retrieve dependencies straight from CodeArtifact.
 
-# CodeStar or CodeCatalyst
+## CodeStar or CodeCatalyst
 
 `Discontinued as of July 2024 - new name CodeCatalyst`
 
@@ -78,7 +79,7 @@ Quick way to get started to correctly set-up CodeCommit, CodePipeline, CodeBuild
 
 Can edit code in the cloud using aws Cloud9
 
-# Cloud9
+## Cloud9
 
 Cloud IDE writing, running and debugging code.
 

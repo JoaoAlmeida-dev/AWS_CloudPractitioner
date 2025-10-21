@@ -1,8 +1,10 @@
 Next section [sec14-CloudMonitoring](../sec14-CloudMonitoring/sec14-157-Cloudwatch.md)
 
-# Global integration
+# Section 13 Cloud integrations
 
-## SQS
+## Global integration
+
+### SQS
 * Oldest AWS service
 * Fully managed service, use to decouple apps
 * Scales from 1 message/s to 10000 msg/s
@@ -14,7 +16,7 @@ Next section [sec14-CloudMonitoring](../sec14-CloudMonitoring/sec14-157-Cloudwat
 Has `FIFO` option - FIFO = first in first out
 
 
-## Kinesis
+### Kinesis
 
 `Real time big data streaming`
 
@@ -26,7 +28,7 @@ Not for exam but good to know:
 * Kinesis DAta Analytics: perform real-time analytics on streams with SQL
 * Kinesis Video Streams: monitor real-time video strams for analytics or ML
 
-## SNS
+### SNS
 
 Simple Notification Service
 
@@ -37,7 +39,7 @@ Has a mqtt like structure : Publishers and Subscribers
 * Each subscribers ge ts all messages
 * Up to 12,500,00 subscriptions per topic, 10,000 topics limit
 
-## Amazon MQ
+### Amazon MQ
 
 
 SQS and SNS are "cloud-native"

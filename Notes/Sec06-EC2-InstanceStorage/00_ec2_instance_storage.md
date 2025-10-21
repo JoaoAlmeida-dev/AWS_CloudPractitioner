@@ -1,6 +1,9 @@
 Next section [Sec07-ELB_ASG](../Sec07-ELB_ASG/sec07.md)
 
-# EBS
+# Section 6 EC2 instance storage
+
+
+## EBS
 
 Network drives attatched to one EC2 instance at a time.
 
@@ -12,7 +15,7 @@ Locked to an Availability Zone (AZ)
 * Volume in us-east-1a cannot be attached to us-east-1b.
 * To move volume accross, first need to snapshot it.
 
-# AMI - Amazon Machine Image
+## AMI - Amazon Machine Image
 
 Is like a container image, maintains 
 
@@ -22,7 +25,7 @@ Faster boot because all software is `pre-packaged`
 
 Built for specific region. But can be copied between regions. 
 
-# EC2 Image Builder
+## EC2 Image Builder
 
 Automate the creation of VMs or Container images - EC2 AMIs
 
@@ -37,7 +40,7 @@ Free service, only pay for resources such as ec2 instances, ami, storage, etc.
 5. Runs test suite on test instance;
 
 
-# EC2 Instance Store
+## EC2 Instance Store
 
 EBS volumes are `network drives` with good but limited performance.
 
@@ -48,7 +51,7 @@ EC2 instance store are high-performance hardware disks attatched to EC2
 * Good for buffer / cache / scratch data / temporary content
 * Risk of data loss if hardware fails
 
-# EFS - Elastic File System
+## EFS - Elastic File System
 
 Managed NFS (network file system) that can be mounted on 100s of EC2 instances
 
@@ -62,7 +65,7 @@ Works only with Linux EC2 instances in multi-AZ
 * Pay per use
 * No capacity planning
   
-## EBS vs EFS
+### EBS vs EFS
 
 | EBS           | EFS           |
 | ------------- | ------------- |
@@ -71,7 +74,7 @@ Works only with Linux EC2 instances in multi-AZ
 | Not a sync, only a copy | All in sync, shared file system |
 
 
-## EFS Infrequent Access (EFS-IA)
+### EFS Infrequent Access (EFS-IA)
 
 Storage class that is cost-optimized for files not accessed every day
 
@@ -85,7 +88,7 @@ Example: move files that are not accessed for 60 days to EFS-IA
 
 Transparent to the apps accessing EFS
 
-# Shared responsibility model for EC2 Storage
+## Shared responsibility model for EC2 Storage
 
 | AWS           | USER           |
 | ------------- | ------------- |
@@ -94,13 +97,13 @@ Transparent to the apps accessing EFS
 | Replacing faulty hardware| Responsibility of any data on the drives |
 | Ensuring employees `cannot` access your data| Understanding the risk of using EC2 instance store | 
 
-# FSX 
+## FSX 
 
 Launch 3rd party high performance file systems on AWS.
 
 Fully managed service.
 
-## FSX for Windows file server
+### FSX for Windows file server
 
 Fully managed, highly reliable and scalable `Windows native` shared file system.
 
@@ -112,7 +115,7 @@ Integrated with Microsoft Active directory
 
 Can be accessed from AWS or your on premise infrastructure
 
-## FSX for Lustre
+### FSX for Lustre
 
 Fully managed, high performance, scalable file storage for `High Performance Computing (HPC)`.
 

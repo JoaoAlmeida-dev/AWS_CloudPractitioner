@@ -1,5 +1,7 @@
 Next section [Sec19-AdvIdentity](../Sec19-AdvIdentity/234-sts.md)
 
+# Section 18 Account management
+
 # Account best practices
 * Operate multiple accounts using organizations
 * Use SCP (service control policies) to restrict account power

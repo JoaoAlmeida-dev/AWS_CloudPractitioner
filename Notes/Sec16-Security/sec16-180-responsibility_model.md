@@ -1,6 +1,8 @@
 Next lecture [here](./sec16-181-dd0s.md)
 
-# Shared Responsibility model
+# Section 16 Security
+
+## Shared Responsibility model
 
 * AWS responsibility - security `of` the cloud
   * Protecting infrastructure
@@ -15,9 +17,9 @@ Next lecture [here](./sec16-181-dd0s.md)
   * Training
 
 [Diagram here](https://aws.amazon.com/compliance/shared-responsibility-model)
-### Examples
+## Examples
 
-#### RDS
+### RDS
 
 |AWS | User|
 |-|-|
@@ -28,7 +30,7 @@ Next lecture [here](./sec16-181-dd0s.md)
 || Database encryption setting|
 |||
 
-#### S3
+### S3
 |AWS | User|
 |-|-|
 |Guarantee user gets unlimited storage|Bucket configuration|

@@ -3,6 +3,7 @@ End of course
 Go back to [README](../../README.MD)
 
 ---
+# Section 21 Architecting
 
 # AWS Right sizing
 

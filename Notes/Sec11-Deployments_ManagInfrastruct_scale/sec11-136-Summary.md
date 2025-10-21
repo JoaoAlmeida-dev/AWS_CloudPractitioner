@@ -1,8 +1,9 @@
 Next section [Sec12-GlobalInfrastructure](../Sec12-GlobalInfrastructure/sec12-138-GlobalInfra.md)
+# Section 11 Deployments
 
-# Summary
+## Summary
 
-## Deployment services
+### Deployment services
 
 * CloudFormation : (AWS only)
   * Infrastructure as code, works with almost all AWS resources
@@ -13,7 +14,7 @@ Next section [Sec12-GlobalInfrastructure](../Sec12-GlobalInfrastructure/sec12-13
 * CodeDeploy (hybrid): deploy and upgrade any app onto servers
 * Systems Manager (hybrid): patch, configure and run commands at scale
 
-## Developer services
+### Developer services
 
 * CodeCommit: Store code in private git repository (version controlled)
 * CodeBuild: Build and test code in AWS

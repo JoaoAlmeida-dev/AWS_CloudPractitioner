@@ -1,6 +1,8 @@
 Next section [Sec06-EC2-InstanceStorage](../Sec06-EC2-InstanceStorage/00_ec2_instance_storage.md)
 
-# Responsibility model
+# Section 5 EC2
+
+## Responsibility model
 
 | AWS           | User      |
 | ------------- | ------------- |

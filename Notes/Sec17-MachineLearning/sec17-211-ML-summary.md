@@ -1,6 +1,8 @@
 Next section [Sec18-AccountMngmt](../Sec18-AccountMngmt/212-organizations.md)
 
-# Summary
+# Section 17 Machine learning
+
+## Summary
 
 * Rekognition: face detection, labeling, celebrity recognition
 * Transcribe: audio to text (ex: subtitles)

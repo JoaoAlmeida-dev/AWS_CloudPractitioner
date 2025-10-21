@@ -1,6 +1,8 @@
 Next section [Sec11-Deployments_ManagInfrastruct_scale](../Sec11-Deployments_ManagInfrastruct_scale/sec11-121-CloudFormation.md)
 
-# Summary
+# Section 10 Others
+
+## Summary
 
 * `Docker` : container tech to run apps
 * `ECS` : Run Docker containers on EC2 instances
@@ -11,7 +13,7 @@ Next section [Sec11-Deployments_ManagInfrastruct_scale](../Sec11-Deployments_Man
 * `Batch` : Run batch jobs on AWS accross managed EC2 instances
 * `Lightsail` : predictable & low pricing for simple apps and Dbs stacks
 
-## Lambda summary
+### Lambda summary
 * What:
   * Serverless
   * Function as a service

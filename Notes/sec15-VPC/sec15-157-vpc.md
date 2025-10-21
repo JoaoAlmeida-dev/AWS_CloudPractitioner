@@ -1,11 +1,11 @@
 Next Section [Sec16-Security](../Sec16-Security/sec16-180-responsibility_model.md)
 
-# VPC - Virtual Private Cloud
+# Section 15 VPC - Virtual Private Cloud
 
 * Private network to deploy resources
 * Linked to specific region
 
-### Subnets
+#### Subnets
 
 Allow partition of network inside VPC
 
@@ -16,7 +16,7 @@ Allow partition of network inside VPC
 
 Access to internet and between VPCs `Route tables` are used
 
-### IGP - Internet Gateways
+#### IGP - Internet Gateways
 
 Helps VPC connect to the internet
 Public subnets have a route to the internet gateway
@@ -25,7 +25,7 @@ Public subnets have a route to the internet gateway
 `NAT Gateways` (AWS managed) & `NAT Instances` (self managed) allow instances in private subnets to access the internet while remaining private
 
 
-# VPC flow logs
+## VPC flow logs
 
 Capture information about ip traffic
 
@@ -36,14 +36,14 @@ Capture information about ip traffic
 Helps monitor and troubleshoot connectivity issues
 
 
-# VPC peering
+## VPC peering
 
 Connect two VPCs privately using AWS Network
 (make them behave as if they were on same network)
 
 VPC peering ocnnection is `not` transitive (must be established for each VPC that need to comunicate to one another)
 
-# VPC Endpoint
+## VPC Endpoint
 
 Endpoints allow connection to aws services using private network instead of www public network
 
@@ -53,7 +53,7 @@ Endpoints allow connection to aws services using private network instead of www 
 VPC endpoint gateway : Only S3 and DynamoDB
 VPC endpoint interface : The remaining services
 
-# PrivateLink
+## PrivateLink
 
 Secure and scalable way to expose  service to 1000s of VPCs
 
@@ -62,22 +62,22 @@ Does not require VPC peering, internet gateway, NAT, route tables...
 Requires network load balancer (service VPC) and ENI (Customer VPC)
 
 
-# Site to Site VPN & Direct Connect
+## Site to Site VPN & Direct Connect
 
-## Site to Site VPN
+### Site to Site VPN
 
 * Connect on prem VPN to AWS
 * Connection is auto encrypt
 * Goes over public internet
 
-## Direct Connect
+### Direct Connect
 
 * Establish a physical connection between on prem and aws
 * Connection is private, secure and fast
 * Goes over private network
 * Takes at least a month to setup
 
-# AWS client VPN
+## AWS client VPN
 
 Connect from personal computer using OpenVPN to a private network on AWS and On-prem.
 
@@ -85,7 +85,7 @@ Allow to connect to EC2 instances over a private IP (just as if we were in the p
 
 * Goes over public internet
 
-# Transit Gateway
+## Transit Gateway
 
 Transitive peering between thousands of VPC and on-prem, hub-and-spoke (star) connection
 
@@ -93,7 +93,7 @@ Transitive peering between thousands of VPC and on-prem, hub-and-spoke (star) co
 * Works with Direct conect Gateway, VPC connections
 
 
-# Summary
+## Summary
 |Service|Description|
 |--|--|
 | VPC| Virtual private cloud|

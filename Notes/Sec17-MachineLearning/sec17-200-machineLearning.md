@@ -1,6 +1,6 @@
 Next lecture [here](./sec17-211-ML-summary.md)
 
-# Machine learning
+# Section 17 Machine learning
 
 ### Rekognition
 

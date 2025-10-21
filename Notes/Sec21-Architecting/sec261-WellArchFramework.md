@@ -1,6 +1,8 @@
 Next lecture [here](./sec268-WellArchTool.md)
 
 
+# Section 21 Architecting
+
 # Well architected framework
 
 * Stop guessing capacity needs

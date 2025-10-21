@@ -1,7 +1,6 @@
 Next lecture [here](./sec253-Migrations.md)
 
-
-# Other services
+# Section 20 Other services
 
 ## Workspaces
 Desktop as a service - provision windows or linux desktops

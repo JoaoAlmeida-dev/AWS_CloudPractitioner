@@ -1,6 +1,8 @@
 Next section [Sec08-S3](../Sec08-S3/sec08-s3.md)
 
-# ELB - Elastic load balancer 
+# Section 7 ELB ASG
+
+## ELB - Elastic load balancer 
 
 Load balancer forwards internet traffic to multiple servers (EC2 instances) downstream.
 
@@ -22,7 +24,7 @@ High availability across Availabity zones
 Cheaper to setup own self managed load balancer - but will be a lot more effort.
 
 
-### Kinds of ELBs - Load Balancers
+#### Kinds of ELBs - Load Balancers
 
 * Application Load Balancer (HTTP / HTTPS only) - Layer 7
 * Network Load Balancer (ultra high performance, allows for TCP) - Layer 4
@@ -37,7 +39,7 @@ Cheaper to setup own self managed load balancer - but will be a lot more effort.
 | Static DNS (URL) | Static IP through Elastic IP | Intrusion detection / deep packet inspection|
 |Routes traffic to downstream EC2 instances (could be other targets that EC2) | Same as ALB | Balances load into virtual appliances for security analysis ( firewall, deep packet analysis, etc.) |
 
-# ASG - Auto scaling group
+## ASG - Auto scaling group
 
 Scales the ammount of servers (ec2 instances) to match demmand.
 
@@ -47,7 +49,7 @@ Scales the ammount of servers (ec2 instances) to match demmand.
 * Automatically register new instances to a load balancer
 * Cost `savings` as we run onluy ammount of instances needed.
 
-### Scaling strategies
+#### Scaling strategies
 
 * Manual scaling
   * Scale manually the number of instances
