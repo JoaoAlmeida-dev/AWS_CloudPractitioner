@@ -107,7 +107,7 @@ Can be used to support internal audit or compliance
   * Leverage AWS System manager
 * For container Images pushed to Amazon ECR
   * Assessment of container images as they are pushed
-* For Lm«ambda Functions
+* For Lambda Functions
   * Identifies software vulnerabilities in function code and package dependencies
   * Assessment of functions as they are deployed
 * Reporting and integration with AWS Security hub

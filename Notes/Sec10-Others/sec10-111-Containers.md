@@ -7,7 +7,7 @@ Launch docker containers on AWS
 * Has integrations with `App Load Balancer`
 
 
-# Fargate
+# ¨¨
 
 Launch docker containers on AWS
 * `No need to provision and maintain` infrastructure (EC2 instances)
