@@ -1,3 +1,5 @@
+Next lecture [here](./responsibility_model.md)
+
 ### On-demand 
 linux or windows - pay by second
 other OS - pay by hour
@@ -88,3 +90,7 @@ Combine with Regional Reserved Instances and Savings Plans to benefit from bilin
 Charged at On-Demand rate whether instances are run or not.
 
 `Suitable` for short term workloads 
+
+---
+
+Next lecture [here](./responsibility_model.md)

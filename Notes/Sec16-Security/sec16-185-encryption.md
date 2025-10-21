@@ -1,3 +1,5 @@
+Next lecture [here](./sec16-199-summary.md)
+
 # Encryption
 
 ## Data at rest vs Data in transit
@@ -202,13 +204,5 @@ Define zone of trust = AWS account or aws organization
 Flags any access to resource from outside zone of trust as **findings**
 
 
-
-
-
-
-
-
-
-
-
-
+---
+Next lecture [here](./sec16-199-summary.md)

@@ -1,3 +1,6 @@
+Next lecture [here](./sec10-120-Summary.md)
+
+
 # API Gateway
 
 Fully managed service to easily create, publish, maintain, monitor and secure APIs
@@ -48,3 +51,6 @@ Use cases:
 * Websites (Templates for WordPress, Magento, Plesk, Joomla)
 * Dev/Test environment
 * Has High availability but no auto-scaling, limited AWS integrations
+
+---
+Next lecture [here](./sec10-120-Summary.md)

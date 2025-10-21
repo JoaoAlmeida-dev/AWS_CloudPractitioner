@@ -1,3 +1,5 @@
+Next lecture [here](./sec16-185-encryption.md)
+
 # AWS network firewall
 
 
@@ -44,8 +46,5 @@ AWS customers are welcome to security assessment or penetration tests against th
   *  Request flooding (login request flooding, API request flooding)
 
 
-
-
-
-
-
+---
+Next lecture [here](./sec16-185-encryption.md)

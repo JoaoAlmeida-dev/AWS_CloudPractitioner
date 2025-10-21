@@ -1,3 +1,6 @@
+Next lecture [here](./221-pricing-models.md)
+
+
 # AWS Organizations
 
 * Global service
@@ -48,3 +51,6 @@ AWS Resource Access Manager
 Self service portal to **quickly** launch a set of authorized products pre-defined by admins.
 
 Ex: Virtual machines, databases, storage options, etc...
+
+---
+Next lecture [here](./221-pricing-models.md)

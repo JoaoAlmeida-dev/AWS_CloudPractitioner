@@ -1,3 +1,5 @@
+Next lecture [here](./sec17-211-ML-summary.md)
+
 # Machine learning
 
 ### Rekognition
@@ -98,6 +100,5 @@ Answer: 1st floor
 * Extract data from forms and tables
 
 
-
- 
-
+---
+Next lecture [here](./sec17-211-ML-summary.md)

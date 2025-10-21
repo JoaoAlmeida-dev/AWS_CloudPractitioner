@@ -1,3 +1,5 @@
+Next Section [Sec16-Security](../Sec16-Security/sec16-180-responsibility_model.md)
+
 # VPC - Virtual Private Cloud
 
 * Private network to deploy resources
@@ -111,8 +113,6 @@ Transitive peering between thousands of VPC and on-prem, hub-and-spoke (star) co
 | Transit Gateway| Connect thousands of VPC and on prem networks together|
 
 
- 
-
-
-
+---
+Next Section [Sec16-Security](../Sec16-Security/sec16-180-responsibility_model.md)
 

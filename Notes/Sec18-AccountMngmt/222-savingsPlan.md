@@ -1,3 +1,5 @@
+Next lecture [here](./226-trackingCosts.md)
+
 # Savings Plan
 
 Commit a certain $ amount per hour for 1 or 3 years
@@ -20,3 +22,5 @@ Easiest way to setup long term commitments on AWS
 ## Machine learning savings plan
 SageMaker...
 
+---
+Next lecture [here](./226-trackingCosts.md)

@@ -1,3 +1,5 @@
+Next section [Sec08-S3](../Sec08-S3/sec08-s3.md)
+
 # ELB - Elastic load balancer 
 
 Load balancer forwards internet traffic to multiple servers (EC2 instances) downstream.
@@ -62,6 +64,5 @@ Scales the ammount of servers (ec2 instances) to match demmand.
     * Automatically provisions the righ number of instances
     * Useful when load has predictable time-based patterns.
 
-
-
-
+---
+Next section [Sec08-S3](../Sec08-S3/sec08-s3.md)

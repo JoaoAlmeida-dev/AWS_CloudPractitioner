@@ -1,3 +1,5 @@
+Next section [Sec18-AccountMngmt](../Sec18-AccountMngmt/212-organizations.md)
+
 # Summary
 
 * Rekognition: face detection, labeling, celebrity recognition
@@ -12,3 +14,6 @@
 * Kendra: ML-Powered search engine
 * Personalize: real time personalized recommendations
 * Textract: detect text and data in docs
+
+---
+Next section [Sec18-AccountMngmt](../Sec18-AccountMngmt/212-organizations.md)

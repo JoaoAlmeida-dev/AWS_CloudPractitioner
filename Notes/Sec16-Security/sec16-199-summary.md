@@ -1,3 +1,5 @@
+Next section [Sec17-MachineLearning](../Sec17-MachineLearning/sec17-200-machineLearning.md)
+
 # Summary
 
 * **Shield** - Automatic DDoS protection + 24/7 support for advanced issues
@@ -22,3 +24,7 @@
   * Register as a seller in the Reserved Instance Marketplace
 * **IAM Access analyzer** - identify which resources are shared externally
 * **Firewall Manager** - Manage security rules accross an Organization (WAF, Shield ...)
+
+
+---
+Next section [Sec17-MachineLearning](../Sec17-MachineLearning/sec17-200-machineLearning.md)

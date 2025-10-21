@@ -1,3 +1,5 @@
+Next section [Sec21-Architecting](../Sec21-Architecting/sec261-WellArchFramework.md)
+
 ## FIS - AWS Fault Injection Simulator
 
 * Fully managed service running fault injection experiments on aws resources
@@ -34,3 +36,6 @@
 * versis AWS SNS or AWS SES
   * In SNS and SES you manage each msg audience, content and delivery schedule
   * In Pinpoint you create message templates, delivery schedules, highly targeted segments and full campaigns
+
+---
+Next section [Sec21-Architecting](../Sec21-Architecting/sec261-WellArchFramework.md)

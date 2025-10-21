@@ -1,5 +1,6 @@
-# Support plans
+Next lecture [here](./232-accountBestPracticesSummary.md)
 
+# Support plans
 
 ## Basic support plan - FREE
 
@@ -55,6 +56,5 @@
   * Business-critical system down :<**15 minutes**
 
 
-
-
-
+---
+Next lecture [here](./232-accountBestPracticesSummary.md)

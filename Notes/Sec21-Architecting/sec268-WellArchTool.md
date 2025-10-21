@@ -1,3 +1,6 @@
+Next lecture [here](./sec271-Others.md)
+
+
 # AWS Well Architected Tool
 
 Free tool to review architecture against the 6 pillars
@@ -78,3 +81,5 @@ Helps build and execute plan for digital transformation through use of AWS
 * **Scale**
   * Expand pilot initiatives to scale
 
+---
+Next lecture [here](./sec271-Others.md)

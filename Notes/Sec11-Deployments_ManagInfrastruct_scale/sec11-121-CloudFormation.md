@@ -1,3 +1,6 @@
+Next lecture [here](./sec11-126-CodeTools.md)
+
+
 # CloudFormation
 
 Declarative way of outlining AWS infrastructure, for any resources (Most are supported)
@@ -75,3 +78,5 @@ Support for many languages:
 * Checks for app health, publishes health events
 
 
+---
+Next lecture [here](./sec11-126-CodeTools.md)

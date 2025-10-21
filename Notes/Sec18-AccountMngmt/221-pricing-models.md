@@ -1,3 +1,5 @@
+Next lecture [here](./222-savingsPlan.md)
+
 # Pricing models
 
 ## Pay as you go
@@ -136,3 +138,5 @@ Use private IP instead of Public IP for good savings nad bettwer performance
 
 Use same AZ for max savings (at the cost of high availability)
 
+---
+Next lecture [here](./222-savingsPlan.md)

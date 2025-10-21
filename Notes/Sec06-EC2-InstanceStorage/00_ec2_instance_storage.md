@@ -1,3 +1,5 @@
+Next section [Sec07-ELB_ASG](../Sec07-ELB_ASG/sec07.md)
+
 # EBS
 
 Network drives attatched to one EC2 instance at a time.
@@ -120,5 +122,5 @@ Used for Machine Learning, Analytics, Video Processing, FInancial Modeling, etc.
 
 Scales up to 100s GB/s, millions of IOPS, sub-ms latencies.
 
-
-
+---
+Next section [Sec07-ELB_ASG](../Sec07-ELB_ASG/sec07.md)

@@ -1,3 +1,5 @@
+Next lecture [here](./sec11-136-Summary.md)
+
 # SSM
 
 Helps manage EC2 and On-prem systems at scale
@@ -42,10 +44,5 @@ Allows to start secure shell on EC2 and on-prem servers
 * Control access permissions using IAM.
 * Version tracking and (optional) encryption 
 
-
-
-
-
-
-
-
+---
+Next lecture [here](./sec11-136-Summary.md)

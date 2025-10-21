@@ -1,3 +1,4 @@
+Next lecture [here](./sec09-dbsummary.md)
 
 # Aurora vs RDS
 
@@ -254,16 +255,5 @@ Supports:
 * `Heterogeneous` migrations ex: Microsoft SQL Server to Aurora.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
+Next lecture [here](./sec09-dbsummary.md)

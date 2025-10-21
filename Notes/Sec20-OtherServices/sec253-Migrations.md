@@ -1,3 +1,4 @@
+Next lecture [here](./sec257-moreServices.md)
 
 ## Cloud migration strategies - 7Rs
 
@@ -85,3 +86,5 @@
 * **AWS Migration Hub Orchestration** - provides pre-built templates to save time and effort migrating enterprise apps (e.g. SAP, Microsoft SQL Server, etc )
 * Supports migrations status updates from AWS App Migration Service (MGN) or Database Migration Service (DMS)
 
+---
+Next lecture [here](./sec257-moreServices.md)

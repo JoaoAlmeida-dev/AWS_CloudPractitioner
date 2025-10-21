@@ -1,3 +1,9 @@
+End of course
+
+Go back to [README](../../README.MD)
+
+---
+
 # AWS Right sizing
 
 * Scaling up is **easy** so always start small.
@@ -36,3 +42,8 @@ Community forum
 # AWS Manages services (AMS)
 
 Team of people who provide infrastructue and app support
+
+---
+End of course
+
+Go back to [README](../../README.MD)

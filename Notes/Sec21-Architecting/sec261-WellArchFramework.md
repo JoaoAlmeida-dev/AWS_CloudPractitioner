@@ -1,3 +1,6 @@
+Next lecture [here](./sec268-WellArchTool.md)
+
+
 # Well architected framework
 
 * Stop guessing capacity needs
@@ -232,3 +235,6 @@ Minimizing the env impact of running cloud workloads
     * Aurora Global DB
     * DynamoDB Global Table
     * CloudFront    
+
+---
+Next lecture [here](./sec268-WellArchTool.md)

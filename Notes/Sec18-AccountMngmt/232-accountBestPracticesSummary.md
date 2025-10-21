@@ -1,3 +1,5 @@
+Next section [Sec19-AdvIdentity](../Sec19-AdvIdentity/234-sts.md)
+
 # Account best practices
 * Operate multiple accounts using organizations
 * Use SCP (service control policies) to restrict account power
@@ -11,3 +13,6 @@
 * Cloudtrail to record API calls made within account
 * **If account is compromised** change the root password, delete and rotate all passwords/keys, contact aws support
 * Allow user to create pre-defined stacks defined by admins using AWS service catalog
+
+---
+Next section [Sec19-AdvIdentity](../Sec19-AdvIdentity/234-sts.md)

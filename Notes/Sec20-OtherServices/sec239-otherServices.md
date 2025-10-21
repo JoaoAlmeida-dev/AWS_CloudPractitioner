@@ -1,3 +1,6 @@
+Next lecture [here](./sec253-Migrations.md)
+
+
 # Other services
 
 ## Workspaces
@@ -124,3 +127,6 @@ Replication tasks can be scheduled, hourly, daily, etc
 
 Replication tasks are **incremental** after first full load.
 
+
+---
+Next lecture [here](./sec253-Migrations.md)

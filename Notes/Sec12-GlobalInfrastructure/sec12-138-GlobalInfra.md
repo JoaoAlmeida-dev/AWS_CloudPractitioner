@@ -1,3 +1,5 @@
+Next section [Sec13-CloudIntegrations](../Sec13-CloudIntegrations/sec13-149-CloudIntegrations.md)
+
 # Route53
 
 Managed DNS (Domain Name System)
@@ -106,3 +108,6 @@ Extend VPC to more locations - "Extension of an AWs region"
 Example:
 * AWS region: N.Virginia (us-east-1)
 * AWS Local Zones: Boston, Miami, Chicago, Dallas, ...
+
+---
+Next section [Sec13-CloudIntegrations](../Sec13-CloudIntegrations/sec13-149-CloudIntegrations.md)

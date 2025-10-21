@@ -1,3 +1,5 @@
+Next lecture [here](./sec16-181-dd0s.md)
+
 # Shared Responsibility model
 
 * AWS responsibility - security `of` the cloud
@@ -33,3 +35,5 @@
 |Guarantee user gets encryption|Bucket policy / public setting|
 |Ensure separation of data between diff customers| IAM user and roles |
 |Ensure AWS employees can't access data|Enabling encryption|
+
+Next lecture [here](./sec16-181-dd0s.md)
